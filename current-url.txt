@@ -1,1 +1,1 @@
-https://fisher-decimal-trail-garden.trycloudflare.com
+https://api.trycloudflare.com
