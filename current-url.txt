@@ -1,1 +1,1 @@
-https://schema-snap-walked-evanescence.trycloudflare.com
+https://api.trycloudflare.com
