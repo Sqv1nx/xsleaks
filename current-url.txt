@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://mandatory-cyber-for-pts.trycloudflare.com
