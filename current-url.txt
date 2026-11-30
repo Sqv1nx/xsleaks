@@ -1,1 +1,1 @@
-https://petersburg-generate-protect-concepts.trycloudflare.com
+https://api.trycloudflare.com
