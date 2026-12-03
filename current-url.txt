@@ -1,1 +1,1 @@
-https://translation-campus-documents-glucose.trycloudflare.com
+https://api.trycloudflare.com
