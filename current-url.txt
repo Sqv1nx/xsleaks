@@ -1,1 +1,1 @@
-https://referenced-securities-industry-huntington.trycloudflare.com
+https://api.trycloudflare.com
