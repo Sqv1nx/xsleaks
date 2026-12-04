@@ -1,1 +1,1 @@
-https://tours-seventh-assumption-amendments.trycloudflare.com
+https://api.trycloudflare.com
