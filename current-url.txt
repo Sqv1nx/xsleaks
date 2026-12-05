@@ -1,1 +1,1 @@
-https://rotary-bus-attempting-vegetation.trycloudflare.com
+https://api.trycloudflare.com
