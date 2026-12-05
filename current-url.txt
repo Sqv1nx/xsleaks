@@ -1,1 +1,1 @@
-https://plaintiff-rider-spirit-checked.trycloudflare.com
+https://api.trycloudflare.com
