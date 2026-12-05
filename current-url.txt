@@ -1,1 +1,1 @@
-https://virtual-sessions-sitting-colorado.trycloudflare.com
+https://api.trycloudflare.com
