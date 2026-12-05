@@ -1,1 +1,1 @@
-https://discounted-historical-breakfast-mpegs.trycloudflare.com
+https://api.trycloudflare.com
