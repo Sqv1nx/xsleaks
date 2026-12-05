@@ -1,1 +1,1 @@
-https://mid-lives-senate-seventh.trycloudflare.com
+https://api.trycloudflare.com
