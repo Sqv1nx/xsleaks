@@ -1,1 +1,1 @@
-https://ship-ours-exchanges-ports.trycloudflare.com
+https://api.trycloudflare.com
