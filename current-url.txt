@@ -1,1 +1,1 @@
-https://beer-enter-img-gear.trycloudflare.com
+https://api.trycloudflare.com
