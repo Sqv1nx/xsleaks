@@ -1,1 +1,1 @@
-https://artistic-louisiana-offline-allows.trycloudflare.com
+https://api.trycloudflare.com
