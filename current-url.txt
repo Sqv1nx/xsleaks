@@ -1,1 +1,1 @@
-https://wolf-ecology-shaft-obligations.trycloudflare.com
+https://api.trycloudflare.com
