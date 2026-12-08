@@ -1,1 +1,1 @@
-https://tap-contract-seal-mirrors.trycloudflare.com
+https://api.trycloudflare.com
