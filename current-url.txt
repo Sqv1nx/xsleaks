@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://campus-kitty-air-hat.trycloudflare.com
