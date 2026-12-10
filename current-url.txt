@@ -1,1 +1,1 @@
-https://resistant-retirement-wal-regulations.trycloudflare.com
+https://api.trycloudflare.com
