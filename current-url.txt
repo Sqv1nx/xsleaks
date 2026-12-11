@@ -1,1 +1,1 @@
-https://kitty-plays-levels-appointment.trycloudflare.com
+https://api.trycloudflare.com
