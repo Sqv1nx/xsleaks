@@ -1,1 +1,1 @@
-https://adelaide-system-rates-moral.trycloudflare.com
+https://api.trycloudflare.com
