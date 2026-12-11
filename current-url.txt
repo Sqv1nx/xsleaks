@@ -1,1 +1,1 @@
-https://martin-corporation-counted-study.trycloudflare.com
+https://api.trycloudflare.com
