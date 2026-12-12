@@ -1,1 +1,1 @@
-https://queries-repeat-ads-ensures.trycloudflare.com
+https://api.trycloudflare.com
