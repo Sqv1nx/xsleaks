@@ -1,1 +1,1 @@
-https://motorcycle-pub-views-answer.trycloudflare.com
+https://api.trycloudflare.com
