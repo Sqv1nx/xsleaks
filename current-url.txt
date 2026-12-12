@@ -1,1 +1,1 @@
-https://minimize-returned-family-clock.trycloudflare.com
+https://api.trycloudflare.com
