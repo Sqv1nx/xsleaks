@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://probability-decisions-mines-fin.trycloudflare.com
