@@ -1,1 +1,1 @@
-https://came-reproduced-posters-graduation.trycloudflare.com
+https://api.trycloudflare.com
