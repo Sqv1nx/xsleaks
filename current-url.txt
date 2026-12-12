@@ -1,1 +1,1 @@
-https://jackson-eugene-chicken-developers.trycloudflare.com
+https://api.trycloudflare.com
