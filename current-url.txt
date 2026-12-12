@@ -1,1 +1,1 @@
-https://especially-reef-garbage-invitation.trycloudflare.com
+https://api.trycloudflare.com
