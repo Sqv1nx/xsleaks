@@ -1,1 +1,1 @@
-https://huge-trivia-mitchell-chassis.trycloudflare.com
+https://api.trycloudflare.com
