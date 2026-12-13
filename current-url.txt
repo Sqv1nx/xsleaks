@@ -1,1 +1,1 @@
-https://exploration-timer-role-collins.trycloudflare.com
+https://api.trycloudflare.com
