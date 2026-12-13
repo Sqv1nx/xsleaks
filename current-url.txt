@@ -1,1 +1,1 @@
-https://manufacturer-instructions-useful-kind.trycloudflare.com
+https://api.trycloudflare.com
