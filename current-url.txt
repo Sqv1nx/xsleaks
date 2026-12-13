@@ -1,1 +1,1 @@
-https://advice-massive-flexibility-weather.trycloudflare.com
+https://api.trycloudflare.com
