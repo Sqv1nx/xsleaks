@@ -1,1 +1,1 @@
-https://princeton-implemented-port-daughter.trycloudflare.com
+https://api.trycloudflare.com
