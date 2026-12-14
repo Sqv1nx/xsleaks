@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://dental-cab-july-prepare.trycloudflare.com
