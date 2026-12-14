@@ -1,1 +1,1 @@
-https://plane-dow-flush-yellow.trycloudflare.com
+https://api.trycloudflare.com
