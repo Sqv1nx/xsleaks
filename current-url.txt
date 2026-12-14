@@ -1,1 +1,1 @@
-https://zealand-reading-links-carries.trycloudflare.com
+https://api.trycloudflare.com
