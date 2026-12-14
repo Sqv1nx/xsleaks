@@ -1,1 +1,1 @@
-https://shuttle-stewart-such-laugh.trycloudflare.com
+https://api.trycloudflare.com
