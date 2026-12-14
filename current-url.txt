@@ -1,1 +1,1 @@
-https://temp-sister-prefers-fluid.trycloudflare.com
+https://api.trycloudflare.com
