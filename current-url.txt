@@ -1,1 +1,1 @@
-https://planet-tribunal-organizations-thy.trycloudflare.com
+https://api.trycloudflare.com
