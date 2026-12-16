@@ -1,1 +1,1 @@
-https://sugar-appendix-investigator-shelf.trycloudflare.com
+https://api.trycloudflare.com
