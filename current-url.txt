@@ -1,1 +1,1 @@
-https://gossip-powell-formation-adware.trycloudflare.com
+https://api.trycloudflare.com
