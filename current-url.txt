@@ -1,1 +1,1 @@
-https://mambo-proud-towns-prefer.trycloudflare.com
+https://api.trycloudflare.com
