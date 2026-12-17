@@ -1,1 +1,1 @@
-https://capability-impossible-large-stronger.trycloudflare.com
+https://api.trycloudflare.com
