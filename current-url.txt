@@ -1,1 +1,1 @@
-https://saint-nancy-cannon-brothers.trycloudflare.com
+https://api.trycloudflare.com
