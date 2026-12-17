@@ -1,1 +1,1 @@
-https://action-nevada-ser-til.trycloudflare.com
+https://api.trycloudflare.com
