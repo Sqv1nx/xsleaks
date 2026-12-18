@@ -1,1 +1,1 @@
-https://contributed-three-wait-meters.trycloudflare.com
+https://api.trycloudflare.com
