@@ -1,1 +1,1 @@
-https://specify-send-roberts-keys.trycloudflare.com
+https://api.trycloudflare.com
