@@ -1,1 +1,1 @@
-https://subcommittee-achievement-states-solution.trycloudflare.com
+https://api.trycloudflare.com
