@@ -1,1 +1,1 @@
-https://assistance-launch-beliefs-victoria.trycloudflare.com
+https://api.trycloudflare.com
