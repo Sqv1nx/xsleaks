@@ -1,1 +1,1 @@
-https://casey-accompanying-joy-shadow.trycloudflare.com
+https://api.trycloudflare.com
