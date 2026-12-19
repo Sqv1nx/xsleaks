@@ -1,1 +1,1 @@
-https://awareness-kent-fundamental-rapid.trycloudflare.com
+https://api.trycloudflare.com
