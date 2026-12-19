@@ -1,1 +1,1 @@
-https://have-incentive-targeted-ceiling.trycloudflare.com
+https://api.trycloudflare.com
