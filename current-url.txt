@@ -1,1 +1,1 @@
-https://where-worker-chubby-roll.trycloudflare.com
+https://api.trycloudflare.com
