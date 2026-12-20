@@ -1,1 +1,1 @@
-https://sculpture-beds-gives-harvard.trycloudflare.com
+https://api.trycloudflare.com
