@@ -1,1 +1,1 @@
-https://convicted-refused-roughly-cardiac.trycloudflare.com
+https://api.trycloudflare.com
