@@ -1,1 +1,1 @@
-https://blogs-big-filed-power.trycloudflare.com
+https://api.trycloudflare.com
