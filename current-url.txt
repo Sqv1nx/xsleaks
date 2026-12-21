@@ -1,1 +1,1 @@
-https://locale-against-capture-selection.trycloudflare.com
+https://api.trycloudflare.com
