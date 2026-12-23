@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://plug-matrix-lifetime-promptly.trycloudflare.com
