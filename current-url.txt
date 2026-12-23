@@ -1,1 +1,1 @@
-https://zen-und-maintained-button.trycloudflare.com
+https://api.trycloudflare.com
