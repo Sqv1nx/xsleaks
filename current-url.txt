@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://everyday-thousands-drums-router.trycloudflare.com
