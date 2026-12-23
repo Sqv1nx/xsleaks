@@ -1,1 +1,1 @@
-https://best-lion-elect-calculator.trycloudflare.com
+https://api.trycloudflare.com
