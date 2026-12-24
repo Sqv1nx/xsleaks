@@ -1,1 +1,1 @@
-https://wagner-southern-athletic-slight.trycloudflare.com
+https://api.trycloudflare.com
