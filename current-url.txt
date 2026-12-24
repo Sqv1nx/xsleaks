@@ -1,1 +1,1 @@
-https://prepaid-projection-brad-knowing.trycloudflare.com
+https://api.trycloudflare.com
