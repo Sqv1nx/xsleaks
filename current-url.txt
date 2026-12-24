@@ -1,1 +1,1 @@
-https://vhs-competition-facilities-volt.trycloudflare.com
+https://api.trycloudflare.com
