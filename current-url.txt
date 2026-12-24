@@ -1,1 +1,1 @@
-https://writings-erp-cast-collar.trycloudflare.com
+https://api.trycloudflare.com
