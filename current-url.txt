@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://class-closure-bite-libraries.trycloudflare.com
