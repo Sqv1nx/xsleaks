@@ -1,1 +1,1 @@
-https://constitute-ate-economies-productivity.trycloudflare.com
+https://api.trycloudflare.com
