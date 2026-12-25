@@ -1,1 +1,1 @@
-https://assessed-arts-seems-michigan.trycloudflare.com
+https://api.trycloudflare.com
