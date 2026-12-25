@@ -1,1 +1,1 @@
-https://refers-months-hartford-jonathan.trycloudflare.com
+https://api.trycloudflare.com
