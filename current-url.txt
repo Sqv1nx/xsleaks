@@ -1,1 +1,1 @@
-https://rip-editors-beings-approved.trycloudflare.com
+https://api.trycloudflare.com
