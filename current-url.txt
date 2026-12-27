@@ -1,1 +1,1 @@
-https://tape-edwards-ships-adjustment.trycloudflare.com
+https://api.trycloudflare.com
