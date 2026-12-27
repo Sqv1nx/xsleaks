@@ -1,1 +1,1 @@
-https://runtime-markers-frontier-oriental.trycloudflare.com
+https://api.trycloudflare.com
