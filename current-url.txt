@@ -1,1 +1,1 @@
-https://partnerships-trackback-archived-lemon.trycloudflare.com
+https://api.trycloudflare.com
