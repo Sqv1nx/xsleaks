@@ -1,1 +1,1 @@
-https://fabric-pentium-communication-upper.trycloudflare.com
+https://api.trycloudflare.com
