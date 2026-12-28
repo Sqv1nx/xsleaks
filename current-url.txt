@@ -1,1 +1,1 @@
-https://overhead-releases-sampling-subjective.trycloudflare.com
+https://api.trycloudflare.com
