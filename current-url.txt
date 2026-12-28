@@ -1,1 +1,1 @@
-https://peer-state-silence-discs.trycloudflare.com
+https://api.trycloudflare.com
