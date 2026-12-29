@@ -1,1 +1,1 @@
-https://encountered-essential-unexpected-enabling.trycloudflare.com
+https://api.trycloudflare.com
