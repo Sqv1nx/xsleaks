@@ -1,1 +1,1 @@
-https://retailer-caught-insider-exposure.trycloudflare.com
+https://api.trycloudflare.com
