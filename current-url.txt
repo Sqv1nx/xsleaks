@@ -1,1 +1,1 @@
-https://demonstrated-individually-buf-slideshow.trycloudflare.com
+https://api.trycloudflare.com
