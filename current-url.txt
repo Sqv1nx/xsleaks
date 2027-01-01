@@ -1,1 +1,1 @@
-https://cycles-granny-island-cage.trycloudflare.com
+https://api.trycloudflare.com
